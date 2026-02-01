@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SVG Drawing Board</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      text-align: center;
+      user-select: none;
+    }
+
+    h1 {
+      margin-bottom: 5px;
+    }
+
+    p {
+      margin-top: 0;
+      color: #555;
+    }
+
+    .board {
+      display: inline-block;
+      margin-top: 15px;
+    }
+
+    svg {
+      background-color: #fff;
+      border: 2px solid #000;
+      cursor: crosshair;
+    }
+
+    polyline {
+      fill: none;
+      stroke: black;
+      stroke-width: 3;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .controls {
+      margin-top: 10px;
+    }
+
+    button {
+      padding: 8px 16px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>SVG Drawing Board</h1>
+  <p>Click and drag inside the board to draw</p>
+
+  <div class="board">
+    <svg id="canvas" width="800" height="500"></svg>
+  </div>
+
+  <div class="controls">
+    <button id="clear" title="Clear the drawing board">🗑️ Clear</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
